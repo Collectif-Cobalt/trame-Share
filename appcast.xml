@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.3.0</title>
+      <description><![CDATA[
+<h3>README : ce qu'ajoute la 15.3</h3>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 20:07:27 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>15.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.3.0/Trame-15.3.0.zip"
+                 sparkle:edSignature="gQmpRiizBpGul+ESWB4jeWz2yeuthbAgsHBlSpyDqLOWdyU37LyShk49qdK2epjnBzQcnvJEKqt/Ng7wXhQYDA=="
+                 length="10611299"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.2.0</title>
       <description><![CDATA[
 <h3>README : ce qu'ajoute la 15.2</h3>
