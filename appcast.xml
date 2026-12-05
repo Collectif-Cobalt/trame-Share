@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.6.0</title>
+      <description><![CDATA[
+<h3>Navigateur en verre posé sur le dessin (plus de colonne du système) ; en 3D, une barre règle l'angle (dessus, façades, isométries, perspective, vues enregistrées), le style, la projection, les arêtes, les ombres et le sol</h3>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 22:03:58 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>15.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.6.0/Trame-15.6.0.zip"
+                 sparkle:edSignature="/seOEtltPrctiW4iyBqUfOnjJEzP4NkJPCvbU/DZQwYJOqmjvg9LJhU7AVcZPC7/YJuCPYIs1XGe0vb+FetiCA=="
+                 length="10633136"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.5.0</title>
       <description><![CDATA[
 <h3>Outils à un clic : la famille en cours déplie ses outils au-dessus de la palette (plus de clic long) ; la colonne de gauche règle la vue 3D (vues toutes faites, vues enregistrées, « + » pour enregistrer la vue en cours)</h3>
