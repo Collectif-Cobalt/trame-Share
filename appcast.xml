@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.5.0</title>
+      <description><![CDATA[
+<h3>Outils à un clic : la famille en cours déplie ses outils au-dessus de la palette (plus de clic long) ; la colonne de gauche règle la vue 3D (vues toutes faites, vues enregistrées, « + » pour enregistrer la vue en cours)</h3>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 21:32:54 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>15.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.5.0/Trame-15.5.0.zip"
+                 sparkle:edSignature="0KiDlYqFBYk1iNPx9f5RUh6TeR8weadfK3tH3GuVe0ma/ZKx8hUBEGQomcUmsK5M1U4y0z8UZzAOjuV/Zcc4Cg=="
+                 length="10612254"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.4.0</title>
       <description><![CDATA[
 <h3>README : ce qu'ajoute la 15.4</h3>
