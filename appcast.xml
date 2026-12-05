@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.7.0</title>
+      <description><![CDATA[
+<h3>Espace Architecture en verre clair : l'inspecteur est un panneau de verre posé sur le dessin, la barre de titre prend la couleur du dessin, l'espace est clair même quand le Mac est en sombre ; les barres se replient dans une fenêtre étroite</h3>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 23:08:03 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>15.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.7.0/Trame-15.7.0.zip"
+                 sparkle:edSignature="je7b8+rRxmmN3KfwmXpU2/1Hr1sdhOO92axY5pppry5yhk6CwmXKQ6rBftI9SbUt2GgxHSwrL/Nn8KPHxkxBDg=="
+                 length="10642778"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.6.0</title>
       <description><![CDATA[
 <h3>Navigateur en verre posé sur le dessin (plus de colonne du système) ; en 3D, une barre règle l'angle (dessus, façades, isométries, perspective, vues enregistrées), le style, la projection, les arêtes, les ombres et le sol</h3>
