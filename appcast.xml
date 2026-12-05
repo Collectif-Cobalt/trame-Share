@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.0.0</title>
+      <description><![CDATA[
+<h3>README : ce qu'ajoute la 15.0</h3>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:43:43 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>15.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.0.0/Trame-15.0.0.zip"
+                 sparkle:edSignature="66N0upqdheSyDWx+WCGuVkhsmWXoIE+bGfvSlZHaNvMxE1SK2dt9kD0HKray1nNOmH24JnGVJudZUzYzffIUDg=="
+                 length="10467801"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 14.3.0</title>
       <description><![CDATA[
 <h3>Pour l'impression 3D : vis, tiges filetées et écrous métriques (M6 à M30), l'outil Tube du modeleur (le long des arêtes choisies, d'onglet aux coudes), l'analyse des parois plus juste (un coin aigu n'est pas une paroi) et plus rapide ; l'IA d'image servie en local par un ComfyUI de l'agence (adresse et workflow dans Réglages › Assistant)</h3>
