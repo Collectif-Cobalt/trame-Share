@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.4.0</title>
+      <description><![CDATA[
+<h3>Sombre partout (coupes, façades, élévations) ; barre de l'outil Mur raccourcie, style du plan dans le panneau ; zoom sous la main en bas à droite (⌘− ⌘+ ⌘0) ; options de conception dans l'onglet Projet, BCF dans les commentaires ; essais d'interface protégés des réglages d'affichage</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 16:55:35 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>16.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.4.0/Trame-16.4.0.zip"
+                 sparkle:edSignature="0wxO63fHelk5bP4UkFluszSkcBmzmVn0xfaAyTge+nHEmp3z/DDBaAc+TXf4It0a/5gJwkAcp3RUoZfrX0sODQ=="
+                 length="11175056"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.3.1</title>
       <description><![CDATA[
 <h3>Règles collées au bord de la fenêtre (le navigateur flotte par-dessus) ; chaque panneau se cache depuis son propre bouton, le navigateur aussi par ⌃⌘S</h3>
