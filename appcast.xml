@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.3.0</title>
+      <description><![CDATA[
+<h3>Un vrai fond de travail sombre : Réglages › Apparence › Fond de travail (selon l'apparence, blanc, gris anthracite, noir, autre) ; sur fond foncé les traits passent en clair et les règles en sombre ; à l'écran seulement, les planches et exports restent sur papier blanc</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 12:37:34 +0000</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>16.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.3.0/Trame-16.3.0.zip"
+                 sparkle:edSignature="8e0fRMxtHj3P8gNv9fJ5deveXRxpL3bb7IvzkxvOE02308YJpDXZ2XJW/67lbEyoyXL/DdZ2gFMU7sXEhJvHBg=="
+                 length="11126129"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.2.0</title>
       <description><![CDATA[
 <h3>Unités complétées (saisie en pieds et pouces, surfaces du métré et du descriptif, pente en %) ; une police par sorte de texte ; repères tirés des règles ; panneau de droite : phases et versions, dossier (carnet, permis, indices, détails, publication), fonds de plan ; options, BCF et propriétés ouverts dans la fenêtre</h3>
