@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.7.0</title>
+      <description><![CDATA[
+<h3>Salve 2 : nuage de révision, favoris et récents du catalogue, égout et faîtage parmi les niveaux, étiquettes des matériaux en coupe ; essais, aide, aide-mémoire et README</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 20:55:59 +0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>16.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.7.0/Trame-16.7.0.zip"
+                 sparkle:edSignature="4PYKD9JSMF1zVNypxlV+gqOXS2hXdYlg/eOfOdOzOPd0fTF6ftd6X80MsLLFv4YYD2wTXe25zu2oFTNtsN9eAg=="
+                 length="11525961"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.6.0</title>
       <description><![CDATA[
 <h3>Essais d'interface : avant le menu Style, repasser le panneau sur l'onglet Réglages (une étape d'avant le laissait sur Projet) ; vérifié par accessibilité dans une copie d'essai</h3>
