@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.2.0</title>
+      <description><![CDATA[
+<h3>Unités complétées (saisie en pieds et pouces, surfaces du métré et du descriptif, pente en %) ; une police par sorte de texte ; repères tirés des règles ; panneau de droite : phases et versions, dossier (carnet, permis, indices, détails, publication), fonds de plan ; options, BCF et propriétés ouverts dans la fenêtre</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 12:09:02 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>16.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.2.0/Trame-16.2.0.zip"
+                 sparkle:edSignature="g5P9kFGPYVX3bmswNBkZw5QhueTe/BXWVoW1U7VsqqOSqw4ZzlbswDryZknOpYMlqPcVWSILN5+wlPL1O9DkBw=="
+                 length="11110544"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.1.0</title>
       <description><![CDATA[
 <h3>Documents et site dans la fenêtre : métré, nomenclatures, programme, terrain et insertion s'ouvrent en grand depuis le navigateur (les menus gardent la feuille) ; l'onglet Projet mène aux phases, options, remarques BCF, propriétés et fonds de plan ; la carte des calques ne recouvre plus la liste</h3>
