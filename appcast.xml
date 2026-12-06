@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.3.1</title>
+      <description><![CDATA[
+<h3>Règles collées au bord de la fenêtre (le navigateur flotte par-dessus) ; chaque panneau se cache depuis son propre bouton, le navigateur aussi par ⌃⌘S</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 16:24:09 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>16.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.3.1/Trame-16.3.1.zip"
+                 sparkle:edSignature="zipgT+0KPJHKtiiDOleKTriu+NWf7nEtrtHg+2xfFQxa6j1Sk+5eEaJyM+0Mxu8PiFwdxGeMyliuFpI4aYxXAA=="
+                 length="11129609"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.3.0</title>
       <description><![CDATA[
 <h3>Un vrai fond de travail sombre : Réglages › Apparence › Fond de travail (selon l'apparence, blanc, gris anthracite, noir, autre) ; sur fond foncé les traits passent en clair et les règles en sombre ; à l'écran seulement, les planches et exports restent sur papier blanc</h3>
