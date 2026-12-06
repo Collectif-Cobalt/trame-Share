@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 15.9.0</title>
+      <description><![CDATA[
+<h3>Réglages de l'app en liste à gauche : unités (métrique ou impérial, pieds et pouces, surfaces), grille des nouveaux projets et règles graduées au bord du plan, jeux de stylos et de polices gardés sur le Mac et copiés dans le projet quand on les applique</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:40:26 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>15.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v15.9.0/Trame-15.9.0.zip"
+                 sparkle:edSignature="YwFULGh7CgBAgWeQyRorhnxfiCRf1YsmpXB+NetM4bRM3OUg8gWdg+uqkElZkCyYZbmm2LtfZ1+FA5LSVRIXCw=="
+                 length="10788041"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.8.0</title>
       <description><![CDATA[
 <h3>Le même verre dans les espaces Objet, Matériau et Image (toute l'app claire) ; clic droit sur le plan (réglages, dupliquer, semblables, supprimer, élévations d'une pièce) ; menus regroupés : étages dans Vue, scripts dans Outils, Vue rangé par titres — et le menu Vue, retiré par erreur de la 15.4 à la 15.7, revient avec ses raccourcis</h3>
