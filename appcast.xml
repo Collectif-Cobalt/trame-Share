@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.0.0</title>
+      <description><![CDATA[
+<h3>Planches ouvertes dans la fenêtre ; descriptif des ouvrages par lots, écrit depuis la maquette (complément à la main, export Word et PDF) ; cote à la main dans une élévation intérieure ; accueil à l'apparence choisie, avec le plan des modèles et des récents en vignettes ; visite guidée refaite sur la nouvelle interface</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 10:38:22 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>16.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.0.0/Trame-16.0.0.zip"
+                 sparkle:edSignature="q9MQWpS08uUz6dRGMojZMDUJJ7Z6LFiQ8yLkmWr+fIPNdCtK863drr4rda+Cf7CXISnnytXkeW2uG6ci/hw0Bg=="
+                 length="10965448"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 15.9.0</title>
       <description><![CDATA[
 <h3>Réglages de l'app en liste à gauche : unités (métrique ou impérial, pieds et pouces, surfaces), grille des nouveaux projets et règles graduées au bord du plan, jeux de stylos et de polices gardés sur le Mac et copiés dans le projet quand on les applique</h3>
