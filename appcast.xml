@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.9.0</title>
+      <description><![CDATA[
+<h3>Salve 4 : un élément qui revient plusieurs fois dans le maillage ne fait plus planter la 3D des murs rampants ; les bouches de ventilation à la bonne hauteur ; essais du catalogue à jour (169 objets, calque Sanitaires)</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 22:29:44 +0000</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>16.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.9.0/Trame-16.9.0.zip"
+                 sparkle:edSignature="GCm9Vdbi9XEIdU2XtVQfKA9u9ZjDMQw8W3ypo2ol0OG/sU1IphzzDaTlyM5ctwexpvErbn175pndlHQ1YrEABA=="
+                 length="11710954"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.8.0</title>
       <description><![CDATA[
 <h3>Salve 3 : mini-carte, mesurer en 3D, coupe au curseur, un seul étage en 3D, pipette de matériau, caméra sur le plan ; essais, aide et README</h3>
