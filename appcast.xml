@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.8.0</title>
+      <description><![CDATA[
+<h3>Salve 3 : mini-carte, mesurer en 3D, coupe au curseur, un seul étage en 3D, pipette de matériau, caméra sur le plan ; essais, aide et README</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 21:40:58 +0000</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>16.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.8.0/Trame-16.8.0.zip"
+                 sparkle:edSignature="4mowOHAUGzci9W/SFFeqUQp9y+mfIXDLSCpOWk4utEhNfrKU8NC5ERB43DQ5ejUiNZIEumh9/JkSaom7olB2BA=="
+                 length="11635354"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.7.0</title>
       <description><![CDATA[
 <h3>Salve 2 : nuage de révision, favoris et récents du catalogue, égout et faîtage parmi les niveaux, étiquettes des matériaux en coupe ; essais, aide, aide-mémoire et README</h3>
