@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.6.0</title>
+      <description><![CDATA[
+<h3>Essais d'interface : avant le menu Style, repasser le panneau sur l'onglet Réglages (une étape d'avant le laissait sur Projet) ; vérifié par accessibilité dans une copie d'essai</h3>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 19:39:14 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>16.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.6.0/Trame-16.6.0.zip"
+                 sparkle:edSignature="Luvzwrov7cxxDZT8ne2JyhwLxjjE2ldk5enwLZq9j6TaSCF8uNVtOn4QYncz8sXyyDz82m68u2DAS7VOV2LfDA=="
+                 length="11399525"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.5.0</title>
       <description><![CDATA[
 <h3>Traits de norme selon l'échelle sur les planches (jeu d'origine) ; cube d'orientation en 3D ; aide-mémoire des raccourcis (⌘/) ; ⇧⌘M ouvre l'espace Matériau, la liste des parois reste dans le menu Projet ; bulle Partager à quatre choix ; « Plus de réglages » pour dalles, poteaux, poutres, lumières et garde-corps</h3>
