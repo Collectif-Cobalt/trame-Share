@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.10.0</title>
+      <description><![CDATA[
+<h3>Salve 5 : cote angulaire, rayon d'un mur courbe, bout des cotes au choix ; sélection par genre, par propriété, inverser, masquer un moment, fiche au survol ; plan filaire, étage de référence et son opacité, volets en plan, couleur d'une pièce et d'un calque ; Tab retourne une porte, meuble dos au mur, matériau remplacé partout, image collée en fond ; gouttières et éclaté en 3D ; coupe et façade en SVG, capture ×2 ×4 ×8 ; NF C 15-100, résumé du projet, lecture seule</h3>
+      ]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:10:39 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>16.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.10.0/Trame-16.10.0.zip"
+                 sparkle:edSignature="LsqUd/5tOY52vvS3zs0gWxQLPiF5A24CgHPTtOrfUTleMgj/3ic7cOiMFjmtsQ20+3wmgFNzbNnZaVGLBFd4Cw=="
+                 length="11808952"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.9.0</title>
       <description><![CDATA[
 <h3>Salve 4 : un élément qui revient plusieurs fois dans le maillage ne fait plus planter la 3D des murs rampants ; les bouches de ventilation à la bonne hauteur ; essais du catalogue à jour (169 objets, calque Sanitaires)</h3>
