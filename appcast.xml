@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.13.1</title>
+      <description><![CDATA[
+<h3>Fiche au survol tenue à jour après ⌘Z ou une modification (elle gardait les dimensions d'avant) ; make interface passe en entier (169 étapes)</h3>
+      ]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:48:45 +0000</pubDate>
+      <sparkle:version>67</sparkle:version>
+      <sparkle:shortVersionString>16.13.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.13.1/Trame-16.13.1.zip"
+                 sparkle:edSignature="qvJr8EGwmsiM1y4VAAcW+INTOI2NV0NbFoHxQl5h12z+iMV6OYpktM3JzJJl7u3QPup3Au03lE8yjdS0sVWFDg=="
+                 length="12099568"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.13.0</title>
       <description><![CDATA[
 <h3>Essai de charge d'un intérieur meublé (--self-check, et seul par --charge) ; recalcul de la 3D 5 fois plus rapide avec des objets importés (arêtes vives gardées par modèle) ; couettes et rideaux plus légers au même rendu ; empreinte au plan des objets lourds par paquets</h3>
