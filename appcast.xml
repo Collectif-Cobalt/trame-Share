@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.13.0</title>
+      <description><![CDATA[
+<h3>Essai de charge d'un intérieur meublé (--self-check, et seul par --charge) ; recalcul de la 3D 5 fois plus rapide avec des objets importés (arêtes vives gardées par modèle) ; couettes et rideaux plus légers au même rendu ; empreinte au plan des objets lourds par paquets</h3>
+      ]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:26:18 +0000</pubDate>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>16.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.13.0/Trame-16.13.0.zip"
+                 sparkle:edSignature="i9LXc4hEJ/g0tO/8PMk0d1fIrISd0SbCQ1S7vCk5i77APaO/DY90UBvw6qPHAOoQBIY2Xq1ETfaBolzdT8X3Bw=="
+                 length="12099282"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.12.0</title>
       <description><![CDATA[
 <h3>Objets en ligne (les objets 3D gratuits de Poly Haven, nommés en français, avec leurs matériaux ; lecture du glTF et du GLB) ; hauteur de pose d'un objet ; la teinte d'une texture colorée la recolore en gardant son grain ; la liste des rendus en arrière-plan défile et ne passe plus sous les barres du bas ; Claude (MCP) nomme le document touché, peut en choisir un, et n'envoie rien pendant qu'un fichier s'ouvre</h3>
