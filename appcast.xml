@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.12.0</title>
+      <description><![CDATA[
+<h3>Objets en ligne (les objets 3D gratuits de Poly Haven, nommés en français, avec leurs matériaux ; lecture du glTF et du GLB) ; hauteur de pose d'un objet ; la teinte d'une texture colorée la recolore en gardant son grain ; la liste des rendus en arrière-plan défile et ne passe plus sous les barres du bas ; Claude (MCP) nomme le document touché, peut en choisir un, et n'envoie rien pendant qu'un fichier s'ouvre</h3>
+      ]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:28:48 +0000</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>16.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.12.0/Trame-16.12.0.zip"
+                 sparkle:edSignature="qGmVw3XEEY6H9OyLS2NOJWJ5fy9LWSHkkO7twKNqeljjj2rbr462wNcorcmuTfiIwk6oMe15QEJx2b9qFMNrBQ=="
+                 length="12032391"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.11.0</title>
       <description><![CDATA[
 <h3>Claude (MCP) apporte le détail d'une image : un ciel photographié à 360° (ciel_image), des matériaux faits de textures (materiau_images), un objet venu d'un fichier OBJ avec ses parties et ses coordonnées de texture (importer_objet_3d), retirer des lumières ; rendre_photo sans le grand sol et avec le soleil du projet sous un ciel en image ; une recette lit une couleur « #RRGGBB » ; l'ampoule dessinée fait 6 cm</h3>
