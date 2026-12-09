@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.14.0</title>
+      <description><![CDATA[
+<h3>Trame 16.14 : placer la caméra sur le plan et voir son champ ; réouverture des projets après un plantage ; « Mes modèles » enregistrés près de deux fois plus vite</h3>
+<p><b>Caméra sur le plan</b> : clic droit › Placer la caméra… : un clic pour l'œil, à 1,60 m du sol de l'étage, un pour le regard. La caméra de la 3D est en orange avec sa cible, les vues enregistrées en gris avec leur nom : on glisse l'œil ou la cible, la 3D suit en direct ; une vue enregistrée glissée garde sa place (un ⌘Z), un clic la montre en 3D.</p>
+<p><b>Le champ de la caméra</b> : un cône pâle part de l'œil et montre ce que voit chaque caméra, de gauche à droite de l'image (pas en axonométrie).</p>
+<p><b>Panneau 3D › Caméra</b> : l'œil, sa hauteur, le regard et la tête levée ou baissée en chiffres, « Œil à hauteur d'homme » ; une vue enregistrée se remplace par la caméra du moment.</p>
+<p><b>Après un plantage</b>, Trame rouvre elle-même les projets enregistrés qui étaient ouverts (macOS ne le faisait pas toujours). Un arrêt normal ne rouvre rien de plus.</p>
+<p><b>Projets lourds</b> : les formes de « Mes modèles » s'enregistrent en binaire. Sur un intérieur meublé, enregistré en 1,8 s au lieu de 3,1, relu en 1,2 s au lieu de 2,5. La 3D d'une scène lourde se calcule sans figer la fenêtre. Un projet qui a de telles formes passe au format 14 : les versions d'avant la 16.14 ne l'ouvrent plus. Les autres restent lisibles par la 16.13.</p>
+<p><b>Licence</b> : plus rien à accepter à l'ouverture ; le contrat est un lien dans À propos.</p>
+      ]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:36:13 +0000</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>16.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.14.0/Trame-16.14.0.zip"
+                 sparkle:edSignature="Cd3EqHgnfmHwsaud4P2PCtDpErEfx4J4WFPvgsApmZrBhonUDCt2DUGN/e7u2sWZ7M6g9PKxlCHPuyBTsgY2Dw=="
+                 length="12141953"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.13.1</title>
       <description><![CDATA[
 <h3>Fiche au survol tenue à jour après ⌘Z ou une modification (elle gardait les dimensions d'avant) ; make interface passe en entier (169 étapes)</h3>
