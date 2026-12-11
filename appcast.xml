@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.19.0</title>
+      <description><![CDATA[
+<h3>Trame 16.19 : sept finitions relevées à l'écran</h3>
+<p><b>Nom du projet</b> : un projet jamais nommé prend le nom de son fichier, au lieu de « Sans titre ».</p>
+<p><b>Couleurs en mots</b> : une couleur hors RAL s'écrit « bleu foncé », « blanc cassé »… et plus par son code, dans le descriptif comme ailleurs.</p>
+<p><b>3D</b> : plus de damier qui scintille au bord d'une dalle tracée au nu extérieur des murs.</p>
+<p><b>Espace Objet</b> : le panneau ne déborde plus ; le volume se lit à toute taille (« 21 cm³ »).</p>
+<p><b>Espace Image</b> : l'exposition retenue s'affiche en IL.</p>
+<p><b>Accessibilité</b> : boutons Droit et Courbe du mur, « Plus de réglages », mieux annoncés.</p>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 22:30:43 +0000</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>16.19.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.19.0/Trame-16.19.0.zip"
+                 sparkle:edSignature="m7GLnlsbUTtgC81LbTgqsfuaJiu/6ztXgaOAqXSuxhpRRXKzhucr66sDnKoC6GmSSFbzPEsuhV8ZypX9iPjqBA=="
+                 length="12190284"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.18.0</title>
       <description><![CDATA[
 <h3>Trame 16.18 : des rendus plus rapides dehors, et les ombres de contact gardées dedans</h3>
