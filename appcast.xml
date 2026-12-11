@@ -5,6 +5,23 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.17.0</title>
+      <description><![CDATA[
+<h3>Trame 16.17 : des rendus plus justes — pièces sombres à leur vraie clarté, murs sans quadrillage, ombres plus nettes dehors</h3>
+<p><b>Pièces sombres</b> : elles gardent leur clarté, même dans un rendu court. Le débruitage les assombrissait, jusqu'à 40 % en moins.</p>
+<p><b>Murs sombres</b> : le léger quadrillage laissé par le débruitage a disparu.</p>
+<p><b>Vues extérieures</b> : les ombres restent nettes ; le débruitage suit maintenant le bruit mesuré dans l'image.</p>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:43:10 +0000</pubDate>
+      <sparkle:version>71</sparkle:version>
+      <sparkle:shortVersionString>16.17.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.17.0/Trame-16.17.0.zip"
+                 sparkle:edSignature="BqSVRZ1ikHYIsV0zoYrz5UXiTqsFuNbhiPWze9eSUkZ7ws+FDAkg2OeRJ2gnbBDgtAQxCMC2nb/W4CkVrh2KAQ=="
+                 length="12186707"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.16.0</title>
       <description><![CDATA[
 <h3>Trame 16.16 : des bords nets dans tous les rendus ; les longs tableaux d'une planche en colonnes</h3>
