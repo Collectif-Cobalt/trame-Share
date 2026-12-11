@@ -5,6 +5,22 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.18.0</title>
+      <description><![CDATA[
+<h3>Trame 16.18 : des rendus plus rapides dehors, et les ombres de contact gardées dedans</h3>
+<p><b>Vues extérieures</b> : environ 1,6 fois plus rapides. Les points déjà nets ne sont plus recalculés, sans différence visible sur l'image.</p>
+<p><b>Intérieurs</b> : le débruitage garde les ombres de contact (sous un plafond, au pied d'un mur), qu'il effaçait même en qualité fine. Les points blancs isolés disparaissent aussi.</p>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 20:43:12 +0000</pubDate>
+      <sparkle:version>72</sparkle:version>
+      <sparkle:shortVersionString>16.18.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.18.0/Trame-16.18.0.zip"
+                 sparkle:edSignature="O6FRR6+00K09iq1MACabCsd4FSGwv+XYb2X0cXY0+bM8zT6JLcuGyPRf1WwI/K3x9gvRG5bcG6Jiv3JSAfxhAg=="
+                 length="12189219"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.17.0</title>
       <description><![CDATA[
 <h3>Trame 16.17 : des rendus plus justes — pièces sombres à leur vraie clarté, murs sans quadrillage, ombres plus nettes dehors</h3>
