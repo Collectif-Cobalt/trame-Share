@@ -5,6 +5,22 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 16.16.0</title>
+      <description><![CDATA[
+<h3>Trame 16.16 : des bords nets dans tous les rendus ; les longs tableaux d'une planche en colonnes</h3>
+<p><b>Rendus</b> : les contours ne sortent plus en escalier. Le débruitage les abîmait ; il garde maintenant des bords lisses, et les petits points noirs dans les angles disparaissent.</p>
+<p><b>Planches</b> : un tableau plus haut que la feuille (descriptif, menuiseries…) se coupe en colonnes, l'en-tête répété. Le cartouche n'affiche plus « Échelle » quand la planche n'a que des tableaux.</p>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:31:54 +0000</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>16.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v16.16.0/Trame-16.16.0.zip"
+                 sparkle:edSignature="tsRdXQifwky/RPc3rIhy51gmPqWvv3i/epqY5jkpjkX6YVNWLjrNkfCpleR5037cKR5XUlK+dyUaOP4rQXaACQ=="
+                 length="12183814"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.15.0</title>
       <description><![CDATA[
 <h3>Trame 16.15 : des vitres sans grain dans les rendus ; le descriptif posé sur une planche, entier ou lot par lot ; « Signaler un problème… » dans le menu Aide</h3>
