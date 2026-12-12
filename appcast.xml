@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.3.0</title>
+      <description><![CDATA[
+<h3>Trame 17.3 : apprendre Trame en seize exercices</h3>
+<p><b>Formation</b> : seize exercices, d'un premier mur au dossier de permis, pour environ cinq heures. La consigne reste à côté du dessin, Trame vérifie chaque étape, et un corrigé s'ouvre à la demande. Elle est sur l'accueil et dans Aide › Formation ; on la quitte et on la reprend au même endroit.</p>
+<p><b>Murs</b> : le tracé s'accroche à l'axe et aux faces des murs déjà posés, et montre la distance au plus proche.</p>
+<p><b>Planches</b> : un plan qu'on pose montre le bâtiment seul, sans la parcelle qui le faisait déborder de la feuille. « Terrain et parcelle », dans les calques de la vue, la remet. Les vues déjà posées ne changent pas.</p>
+<p><b>Barres d'outils</b> : « Sur les murs » et « Bibliothèque » passent devant et restent visibles dans une fenêtre étroite. Cliquer dans un champ de mesure choisit sa valeur : on tape, elle est remplacée.</p>
+<p><b>Cotes automatiques</b> : dans une pièce, elles passent à côté de son nom.</p>
+<p><b>Terrassement</b> : la vue s'adapte à la largeur de la fenêtre.</p>
+      ]]></description>
+      <pubDate>Sat, 12 Dec 2026 18:29:25 +0000</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>17.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.3.0/Trame-17.3.0.zip"
+                 sparkle:edSignature="z81mVH1fpL1PRcVifLameB1W3/XyRP8axof7ALhcvt9/cLAHCS2ib7YJSl8LJZ3JxTXIfCtXM6+MeMqoTJKeBA=="
+                 length="12710823"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.2.0</title>
       <description><![CDATA[
 <h3>Trame 17.2 : le guide dans l'app, et une recherche d'outils</h3>
