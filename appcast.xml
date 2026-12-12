@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.1.0</title>
+      <description><![CDATA[
+<h3>Trame 17.1 : la photo aérienne nette</h3>
+<p><b>Photo aérienne</b> : posée sur le terrain en vraie texture, en 3D comme au rendu photo. On y lit les allées, les massifs, les voitures et les toits ; sur une zone de terrassement, c'est la matière de la zone qui se voit.</p>
+      ]]></description>
+      <pubDate>Sat, 12 Dec 2026 13:08:48 +0000</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>17.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.1.0/Trame-17.1.0.zip"
+                 sparkle:edSignature="YltdxdwiAIlz3vHDPULLi6MNexPVHi3g/5b/AEPVZiJzKZHrykZpYwMAnUcjadCYx6o0Ih89b9FBpVWxrhnlBg=="
+                 length="12433119"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.0.0</title>
       <description><![CDATA[
 <h3>Trame 17.0 : le terrain tel qu'il est, et le terrassement</h3>
