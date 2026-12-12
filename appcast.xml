@@ -5,6 +5,24 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.2.0</title>
+      <description><![CDATA[
+<h3>Trame 17.2 : le guide dans l'app, et une recherche d'outils</h3>
+<p><b>Aide de Trame (⌘?)</b> : une barre de recherche trouve les outils, les commandes, les étapes du guide et les fiches. Chaque outil a sa description, sa touche et un bouton pour le prendre.</p>
+<p><b>Guide « Le terrain et le terrassement »</b> : sept étapes, de l'adresse aux pièces du dossier, avec un bouton qui ouvre l'écran dont on parle. ⌘K y mène aussi.</p>
+<p><b>Terrain et PLU</b> : le résumé des zones de terrassement et un bouton pour les ouvrir ; les boutons du bas se lisent en entier.</p>
+<p><b>Terrassement</b> : les courbes de niveau ne débordent plus sur les colonnes voisines.</p>
+      ]]></description>
+      <pubDate>Sat, 12 Dec 2026 14:45:11 +0000</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>17.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.2.0/Trame-17.2.0.zip"
+                 sparkle:edSignature="WcNyk3fIHq/us8hdb4i/jqtQPl+1fdQTfOh24z1lhKu8VZazvWr/dQk54eMQOyFAv9FdX8ml9e0tsuKCJDd/BQ=="
+                 length="12488485"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.1.0</title>
       <description><![CDATA[
 <h3>Trame 17.1 : la photo aérienne nette</h3>
