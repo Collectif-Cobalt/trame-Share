@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.0.0</title>
+      <description><![CDATA[
+<h3>Trame 17.0 : le terrain tel qu'il est, et le terrassement</h3>
+<p><b>Terrassement</b> (navigateur › Site › Terrassement) : plusieurs zones, plateformes ou rampes (alerte au-delà de 5 %), bordées de talus ou de murs de soutènement à la hauteur calculée. Le plan de terrassement montre ce qu'on creuse (orange) et ce qu'on remblaie (bleu), les courbes du terrain fini tous les 25 cm et un profil A–A' que l'on place où l'on veut ; il se pose sur une planche.</p>
+<p><b>Bilan des terres</b> : déblais, remblais, terre végétale, fouilles, volume à évacuer et nombre de camions ; « Équilibrer » trouve l'altitude qui déplace le moins de terre. Le lot Terrassement entre dans le métré.</p>
+<p><b>Relief précis</b> : le terrain depuis l'adresse se relève au mètre, 30 m autour de la parcelle, avec le LiDAR HD de l'IGN là où il existe et le RGE ALTI ailleurs.</p>
+<p><b>Relevé du géomètre</b> : son CSV l'emporte sur l'IGN dans ce qu'il couvre ; un relevé en Lambert-93 se recale tout seul, des altitudes NGF se ramènent au 0,00.</p>
+<p><b>Habillage du site</b> : les bâtiments voisins à leur vraie hauteur, les routes, les bois et les haies, et la photo aérienne posée sur le terrain en 3D. Chaque zone a sa matière : gazon, gravier, enrobé, dallage…</p>
+<p><b>Ensoleillement</b> : les voisins font de l'ombre depuis le terrain où ils sont posés.</p>
+      ]]></description>
+      <pubDate>Sat, 12 Dec 2026 12:29:18 +0000</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>17.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.0.0/Trame-17.0.0.zip"
+                 sparkle:edSignature="ULS8zdyuFmSXZa4fGTL7qxGzngZiixlHbG5EeSsTO4nlr/MBl6hWkT8/Ex4mMBhyLZDYrZwXPsHj6UceTaoRDQ=="
+                 length="12431392"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 16.19.0</title>
       <description><![CDATA[
 <h3>Trame 16.19 : sept finitions relevées à l'écran</h3>
