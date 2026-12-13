@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.4.0</title>
+      <description><![CDATA[
+<h3>Trame 17.4.0 : le manuel en PDF, et des façades de permis plus justes</h3>
+<p>- <b>Manuel</b> : 42 pages à télécharger depuis Aide › Télécharger le manuel (PDF)…, la fenêtre d'aide, l'accueil ou ⌘K ; il est dans l'application et se lit sans internet - <b>Façades et coupes du permis</b> : les portes et fenêtres montrent leurs cadres et leurs vitres, et l'intérieur ne se voit plus à travers - <b>3D et façades</b> : plus de traits parasites autour des fenêtres ni entre deux étages d'un même mur - <b>Formation</b> : l'exercice 10 indique le bon menu pour « Meuble depuis un lien… »</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 14:52:27 +0000</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>17.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.4.0/Trame-17.4.0.zip"
+                 sparkle:edSignature="g8Vgagc78YbDjz3jzQlcSjOAU0xMauME2Dd6GxjL4bU+TA606Wh4Ml+FyTrU75STtwHV5FDd4uOZR5Bt61+FDg=="
+                 length="14801044"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.3.1</title>
       <description><![CDATA[
 <h3>Trame 17.3.1 : la formation jouée de bout en bout, et ce qu'elle a fait corriger</h3>
