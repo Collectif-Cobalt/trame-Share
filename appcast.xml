@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.3.1</title>
+      <description><![CDATA[
+<h3>Trame 17.3.1 : la formation jouée de bout en bout, et ce qu'elle a fait corriger</h3>
+<p>- <b>Murs composés</b> : l'extérieur de la paroi se place tout seul dehors, quel que soit le sens du tracé - <b>Colonne de gauche</b> : les « + » restent toujours là, la première planche apparaît aussitôt, et un double-clic renomme directement - <b>Planches</b> : déplacer une vue ne bouge plus les autres, et une vue ajoutée ne tombe plus sur une vue déjà posée - <b>Isolation</b> : la valeur U s'affiche dès un projet neuf, avec « ≈ » quand elle vient de valeurs courantes - <b>Matières</b> : une matière choisie apporte sa couleur naturelle, tant que vous n'en avez pas choisi une - <b>Cadrage</b> : le plan, les coupes et les façades s'ouvrent entre les deux panneaux, plus dessous - <b>Façades</b> : plus de trait parasite sur un pignon, et des cotes de niveau lisibles sur le dessin - <b>Panneau de droite</b> : ses bords ne sont plus coupés en 3D et sur une planche - <b>Outils</b> : les barres de Porte, Fenêtre, Escalier, Lumière, Poteau et Poutre tiennent à côté de la colonne - <b>Formation</b> : des consignes plus précises dans les exercices 9 et 13</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 11:36:33 +0000</pubDate>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>17.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.3.1/Trame-17.3.1.zip"
+                 sparkle:edSignature="L+ozTb7oCU+TMRj5xzgVB39MLRZEOtrAFANoBXgWnTOZ53gCVZ/CfsAW9S6Hq7ga8gZygaAMFX3kbgIvXCSXBQ=="
+                 length="12743080"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.3.0</title>
       <description><![CDATA[
 <h3>Trame 17.3 : apprendre Trame en seize exercices</h3>
