@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.5.0</title>
+      <description><![CDATA[
+<h3>Trame 17.5.0 : une couleur par sujet</h3>
+<p>- <b>Outils et navigateur en couleur</b> : un sujet garde la même couleur partout. Orange pour la structure et les façades, cyan pour les portes, les fenêtres et la 3D, vert pour les pièces et les meubles, violet pour les cotes et les planches, rose pour les coupes. - <b>Pièces en couleur</b> : sur le plan, chaque pièce prend une teinte légère selon son nom. Les planches et les PDF restent sans teinte. La case se trouve dans Réglages › Style du plan. - <b>Formation</b> : la progression en seize crans, des étapes numérotées en couleur et un encadré « Trame vérifie » plus visible. - <b>Manuel PDF</b> : cinq parties en couleur, des onglets au bord des pages et des captures à jour. - <b>Mode sombre</b> : les notes, les repères de coupe et la limite de parcelle se lisent enfin sur le fond sombre.</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 16:21:11 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>17.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.5.0/Trame-17.5.0.zip"
+                 sparkle:edSignature="A3ATf1X0C+gAzq8ppDx+dlUJqfmRjCLa7Zz5K4PjPLtTK8lLtsJjKP5aRTputvZkrklv4tBDzXz9ngZJuiKoCw=="
+                 length="14834320"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.4.0</title>
       <description><![CDATA[
 <h3>Trame 17.4.0 : le manuel en PDF, et des façades de permis plus justes</h3>
