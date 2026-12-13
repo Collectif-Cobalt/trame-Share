@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.6.0</title>
+      <description><![CDATA[
+<h3>Trame 17.6.0 : un code de couleurs plus clair</h3>
+<p>- <b>Murs et structure en bleu</b> : avec les étages et les façades. - <b>Portes, fenêtres et baies en orangé</b> : un ton qui tire sur le jaune, facile à repérer. - <b>Objets en vert, cotes en violet, coupes en rose</b> : comme avant. - <b>Documents en violet</b> : le métré, le descriptif et les nomenclatures rejoignent les planches. Le cyan reste à la 3D, et l'outil Sélection passe en gris. - <b>Formation, aide et manuel PDF</b> : ils suivent le même code, avec des captures à jour.</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:31:11 +0000</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>17.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.6.0/Trame-17.6.0.zip"
+                 sparkle:edSignature="Y2eecYt8kmBzrLE1z0hu2H3+U0FL2z6jbjBnzsIYFLa+wpgreOzpuupcjkPIODeKnIZfHgBaULFlzk1v1xghDg=="
+                 length="14834871"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.5.0</title>
       <description><![CDATA[
 <h3>Trame 17.5.0 : une couleur par sujet</h3>
