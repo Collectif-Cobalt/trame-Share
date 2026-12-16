@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.7.0</title>
+      <description><![CDATA[
+<h3>Trame 17.7.0 : la TVA, la déclaration préalable et Carrez</h3>
+<p>- <b>TVA des travaux</b> : 20 %, 10 % ou 5,5 % pour le projet, et un taux à part possible pour chaque lot. Le métré, le tableau et le CSV donnent la TVA par taux et le TTC, et Studio les reprend. - <b>Le projet du hub</b> : dans Planches, la mission et les prestations du projet de Studio, avec leur état. - <b>Ouvrir dans Trame</b> : depuis l'estimation de Studio, le fichier rattaché au projet s'ouvre. - <b>Déclaration préalable</b> : à côté du permis, les pièces DP1 à DP8 avec la condition de chacune, et leurs planches. - <b>Surface loi Carrez</b> : dans la fiche de chaque pièce, et en tableau à poser sur une planche ; garages, caves et extérieurs n'y comptent pas.</p>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 04:19:00 +0000</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>17.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.7.0/Trame-17.7.0.zip"
+                 sparkle:edSignature="jmvJ4oBCBFMXjV4MdyLQzJ1Al9+grl68h3NwFMIT3D6OXEqp05sfZBWbvBKMUQaq4l0kNC9zR8I8uRdlR2umDQ=="
+                 length="14876348"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.6.0</title>
       <description><![CDATA[
 <h3>Trame 17.6.0 : un code de couleurs plus clair</h3>
