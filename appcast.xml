@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.8.0</title>
+      <description><![CDATA[
+<h3>Trame 17.8.0 : un plan plus fluide sur les grands projets</h3>
+<p>- <b>Survol</b> : le plan dessiné est gardé, seuls la sélection, les poignées et la fiche se redessinent par-dessus (0,8 ms au lieu de 30 ms sur l'immeuble de test) ; l'élément sous la souris se trouve 5 fois plus vite. - <b>Zoom et déplacement</b> : sur un grand plan, l'image suit le geste et le plan exact se redessine dès qu'il s'arrête. - <b>Glisser un mur ou un meuble</b> : la scène se refait en 29 ms au lieu de près d'une seconde ; les pièces ne se recalculent que si les murs changent. - <b>Dessin du plan</b> : la teinte des pièces se peint d'une couleur pleine, un quart plus rapide.</p>
+      ]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:57:32 +0000</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>17.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.8.0/Trame-17.8.0.zip"
+                 sparkle:edSignature="31PIOZKDFVHYXbf3rzJ5mZWcjpg0L8JuP+3vtMMiyGDngr0r2ogYCr1NLGYnC6sG7t+4RDhAZ5e25b03JQ+SBw=="
+                 length="14902393"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.7.0</title>
       <description><![CDATA[
 <h3>Trame 17.7.0 : la TVA, la déclaration préalable et Carrez</h3>
