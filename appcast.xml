@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.10.0</title>
+      <description><![CDATA[
+<h3>Trame 17.10.0 : les portes par type puis par pose, les portes de garage</h3>
+<p>- <b>Le type, puis la pose, puis les options</b> : le panneau d'une porte se règle dans cet ordre, et ne montre que les poses possibles pour le type choisi. Le galandage et le rail en applique sont des poses, plus des types. - <b>Portes intérieures</b> : isoplane, postformée, âme pleine, bois massif, vitrée, coupe-feu, acoustique, placard. Poses : battante (1 ou 2 vantaux, tiercée), à galandage, en applique, va-et-vient, pliante, affleurante, sur 2 rails. - <b>Portes extérieures</b> : entrée (fixe latéral, imposte), service, cave ou local technique. - <b>Portes de garage</b> : sectionnelle, sectionnelle latérale, basculante débordante ou non, enroulable, battante, coulissante, pliante. Ouvert, le tablier se voit en tirets sur le plan, et à sa place pendant la visite. - <b>Options</b> : huisserie, serrure, ferme-porte, oculus, grille, rail capoté, matériau, vitrage, motorisation, portillon, hublots, aspect, isolation. Elles suivent au tableau des menuiseries et au descriptif. - <b>Métré</b> : les portes de garage ont leur ligne. - <b>Projets d'avant</b> : ils gardent leur dessin ; une porte déjà réglée « À galandage » garde sa pose, il reste à choisir son type.</p>
+      ]]></description>
+      <pubDate>Wed, 23 Dec 2026 23:33:00 +0000</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>17.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.10.0/Trame-17.10.0.zip"
+                 sparkle:edSignature="uDYYnUv2HADNrAuWAwfjemTRCKY7+qPJ9vq+ladhq5wHY6NLcSCuwDdgHNxb5GaBQDhFNW/UKfmhOqofdGy4Aw=="
+                 length="15064902"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.9.0</title>
       <description><![CDATA[
 <h3>Trame 17.9.0 : visiter la maison, les familles de menuiseries</h3>
