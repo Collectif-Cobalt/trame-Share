@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.9.0</title>
+      <description><![CDATA[
+<h3>Trame 17.9.0 : visiter la maison, les familles de menuiseries</h3>
+<p>- <b>Visiter la maison</b> : en 3D, « Visiter » (⌥⌘V), puis un clic sur le plan ; ou clic droit sur le plan › Visiter d'ici. Glisser regarde autour, un clic y va, les flèches ou ZQSD marchent en continu. On glisse le long des murs, on passe les portes, on monte les escaliers. - <b>Mini-carte</b> : elle montre où l'on est et vers où l'on regarde ; un clic vous y place. Échap sort et rend la vue d'avant. - <b>Portes</b> : deux familles dans le panneau et la bibliothèque. Extérieures : entrée, service, garage. Intérieures : isoplane, postformée, coupe-feu, acoustique, à galandage, coulissante en applique, vitrée. - <b>Fenêtres et baies</b> : fenêtre, porte-fenêtre, baie coulissante, châssis fixe. - <b>Verrières intérieures</b> : fixe, coulissante, battante, passe-plat, avec leurs repères (V1, V2…) et leur ligne au métré. - <b>Feu et acoustique</b> : la tenue au feu et l'affaiblissement suivent au tableau des menuiseries, au descriptif et dans l'IFC.</p>
+      ]]></description>
+      <pubDate>Wed, 23 Dec 2026 22:02:16 +0000</pubDate>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>17.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.9.0/Trame-17.9.0.zip"
+                 sparkle:edSignature="7mMX4WhhF6N+kHnDdFHh6Mzf+jvIMGv4RIKrqlec57W3Ajob18mosJ4vbxPsK4c2/mf3ErBCJTa6GP/ueGQXAQ=="
+                 length="14974336"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.8.0</title>
       <description><![CDATA[
 <h3>Trame 17.8.0 : un plan plus fluide sur les grands projets</h3>
