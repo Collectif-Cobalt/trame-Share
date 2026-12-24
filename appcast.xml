@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.22.0</title>
+      <description><![CDATA[
+<h3>Trame 17.22.0 : l'ouverture des fenêtres et des verrières</h3>
+<p>- <b>Fenêtres et baies</b> : coulissante, basculante, sur 3 rails, à galandage, à levage ou repliable, avec leur matériau. - <b>Verrières</b> : partie ouvrante, toute hauteur avec porte, d'angle, porte pivotante ou à galandage, passe-plat à guillotine, relevable ou sans vitrage. - <b>Options</b> : soubassement plein, verre cannelé, couleur de l'acier. - <b>Volets</b> : coulissants et brise-soleil orientable. - <b>Fenêtres de toit</b> : à rotation, à projection ou fixes, avec leurs cotes dans le panneau.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 21:02:45 +0000</pubDate>
+      <sparkle:version>95</sparkle:version>
+      <sparkle:shortVersionString>17.22.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.22.0/Trame-17.22.0.zip"
+                 sparkle:edSignature="EeLKJdXfDVy7eoaY+3fdQRw1yVByo90zQIwQzjpYUGqN89PF7XY8D/fPiVb47wGcazhATX1Hk2wLZJ033tYKBg=="
+                 length="16482712"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.21.0</title>
       <description><![CDATA[
 <h3>Trame 17.21.0 : clôtures, portails et piscines</h3>
