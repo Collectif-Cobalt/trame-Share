@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.18.0</title>
+      <description><![CDATA[
+<h3>Trame 17.18.0 : les calepinages dans les prix du métré</h3>
+<p>- <b>Métré</b> : parements de façade, plafonds, cloisons et terrasses calepinés, coupes et casse comprises, avec leur ossature. - <b>Jamais deux fois</b> : l'enduit, la couche de parement d'une paroi, le plafond au forfait et l'ancienne cloison cèdent la place à la pose calée. - <b>Barème</b> : vingt nouveaux prix à régler. Le planning, le budget 5D et le carbone suivent. - <b>À savoir</b> : les prix par défaut sont des ordres de grandeur, à remplacer par ceux de vos fournisseurs.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:55:18 +0000</pubDate>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>17.18.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.18.0/Trame-17.18.0.zip"
+                 sparkle:edSignature="klFrKnvGQgDJOD933VyIi3u/tvo2/VdVWecUqCYWX5ivUt7+y1qm7vvplyJfNcJ5CQ+37ZXpWzY+PJA9+h7wAA=="
+                 length="16123366"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.17.0</title>
       <description><![CDATA[
 <h3>Trame 17.17.0 : faïences, parquets, façades, plafonds, cloisons et terrasses calepinés</h3>
