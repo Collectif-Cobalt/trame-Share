@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.21.0</title>
+      <description><![CDATA[
+<h3>Trame 17.21.0 : clôtures, portails et piscines</h3>
+<p>- <b>Clôtures</b> : grillage, panneaux rigides, barreaudage, lames, claustra, mur plein, haie ou ganivelle, seules ou sur un muret ; elles suivent le terrain. - <b>Portails et portillons</b> : battants, coulissants, autoportants ou télescopiques, avec leurs piliers et leurs options. - <b>Piscines</b> : enterrées, semi-enterrées, hors-sol ou naturelles ; forme, fond, bord, accès, sécurité et équipement. - <b>Calculés</b> : surface, volume d'eau, terre à creuser et à évacuer. Métré, planning et carbone suivent. - <b>3D</b> : le sol et le terrain s'ouvrent sur le bassin, qui se voit aussi en coupe.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 20:14:04 +0000</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>17.21.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.21.0/Trame-17.21.0.zip"
+                 sparkle:edSignature="kyr5z6RVyiL6u5DpI6MXw/Lb5qE2a99j0nNW3NWHcjc2oHZ6RSWdytq5bfhaCWpmTZRYK2TgC1O1yll8aFIRCg=="
+                 length="16389559"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.19.0</title>
       <description><![CDATA[
 <h3>Trame 17.19.0 : les coupes et la casse des sols et faïences dans les prix</h3>
