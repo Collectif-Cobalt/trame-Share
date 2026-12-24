@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.12.0</title>
+      <description><![CDATA[
+<h3>Trame 17.12.0 : le métré par type et par taille</h3>
+<p>- <b>Une ligne par type et taille</b> : menuiseries, volets, murs, cloisons, planchers, couvertures, sols, escaliers, poteaux, poutres et garde-corps. - <b>Barème</b> (Métré et estimation › Barème) : une part fixe, une part selon la taille, un coefficient par matériau, un supplément par option. Un mur vaut la somme de ses couches. - <b>Barème de l'agence</b> : vos prix enregistrés une fois, à appliquer à d'autres projets. - <b>Un prix tapé sur une ligne</b> ne vaut que pour elle ; une flèche la ramène au barème. Un prix réglé dans un projet d'avant vaut toujours pour toute sa famille. - <b>Corrigé</b> : le terrassement se chiffrait à 0 € ; un mur déjà isolé comptait un doublage en plus. - <b>À savoir</b> : les estimations des projets existants changent. Les prix d'origine restent des ordres de grandeur, à remplacer par les vôtres.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:20:21 +0000</pubDate>
+      <sparkle:version>87</sparkle:version>
+      <sparkle:shortVersionString>17.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.12.0/Trame-17.12.0.zip"
+                 sparkle:edSignature="WNlmkafz10zsMv8PDFmmahetzMN6qLk6NqJ0yykQCONnZ+8haKTRmrzlzJEFqA3dHf8SMfkoYZ2tn1Su386oDw=="
+                 length="15257866"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.11.0</title>
       <description><![CDATA[
 <h3>Trame 17.11.0 : le calepinage des sols</h3>
