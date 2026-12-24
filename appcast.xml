@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.11.0</title>
+      <description><![CDATA[
+<h3>Trame 17.11.0 : le calepinage des sols</h3>
+<p>- <b>Calepiner le sol…</b> : un bouton dans le panneau d'une pièce qui a un revêtement de sol. - <b>Motif et format</b> : droit, décalé (moitié, tiers, quart), damier, cabochons, hexagones, opus romain, bâtons rompus, point de Hongrie ; formats courants ou libres, joint, jeu en rive. - <b>Départ et sens</b> : un coin, centré, dans l'axe d'une porte ou d'une fenêtre, un point posé sur le plan puis glissé, ou la même trame qu'une autre pièce. Calage auto cherche le départ sans coupe trop fine. - <b>Contrôle</b> : les coupes trop fines en rouge à l'écran, la largeur des coupes de rive. - <b>Quantités</b> : carreaux entiers et coupés, réemploi des chutes droites, casse, boîtes. Les barres de seuil vont au métré. - <b>Sorties</b> : une planche avec son tableau, le descriptif, et une 3D où chaque carreau est à la même place que sur le plan. - <b>Corrigé</b> : la découpe des formes laissait de fines échardes le long des bords, qui faussaient des surfaces en biais.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:04:01 +0000</pubDate>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>17.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.11.0/Trame-17.11.0.zip"
+                 sparkle:edSignature="MgRac5zAwS6GheX0xWKsHd+WzTEBbryvRyn+V4F9AYMbw93H8qz76bNG4tW95UJRrC8W3mGGyFHhEPAAHD2EBQ=="
+                 length="15208397"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.10.0</title>
       <description><![CDATA[
 <h3>Trame 17.10.0 : les portes par type puis par pose, les portes de garage</h3>
