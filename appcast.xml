@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/trame-Share</link>
     <description>Mises à jour de Trame</description>
     <item>
+      <title>Version 17.17.0</title>
+      <description><![CDATA[
+<h3>Trame 17.17.0 : faïences, parquets, façades, plafonds, cloisons et terrasses calepinés</h3>
+<p>- <b>Faïence</b> : calée mur par mur, niches ajustées aux joints, tablier de baignoire, alignement avec le sol, coupes trop fines en rouge. - <b>Parquets</b> : vrai point de Hongrie (coupe d'onglet), à l'anglaise, à coupe perdue, à échelle, panneaux Versailles. - <b>Façades</b> : briques, pierre et bardage, joints continus d'un étage à l'autre, dessinés sur les façades et les planches. - <b>Plafonds, cloisons, terrasses</b> : dalles, plaques, plots, lames et lambourdes, avec les quantités. - <b>À savoir</b> : une niche n'est pas creusée en 3D, les murs courbes ne se calepinent pas, l'ossature est une estimation.</p>
+      ]]></description>
+      <pubDate>Thu, 24 Dec 2026 18:17:37 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>17.17.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Collectif-Cobalt/trame-Share/releases/download/v17.17.0/Trame-17.17.0.zip"
+                 sparkle:edSignature="DLRPDRCEXwqGpbkkBrxnFDv9BHezmCsjQwnRJy4yc08V7iAQ/wVzz5H+oETMDpyq+q35Q2kLamZKfA++mXBTDQ=="
+                 length="16108400"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 17.16.0</title>
       <description><![CDATA[
 <h3>Trame 17.16.0 : l'énergie en 6D, l'entretien et le carbone en 7D</h3>
